@@ -10,7 +10,7 @@ The form collects basic personal, academic, technical skill, and contact informa
 
 The complete form is aligned using an HTML `<table>` without using CSS or JavaScript.
 
-## Live Demo : 
+## Live Demo : https://thesumitbhalerao.github.io/student-registration-form-htmlAug13/
 
 ## ✨ Features
 
